@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get your free solar energy quote - Contact SolarPro today">
+    <title>Get Free Quote - SolarPro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" fill="#007BFF"/>
+                        <path d="M20 8 L20 32 M8 20 L32 20" stroke="white" stroke-width="2"/>
+                        <circle cx="20" cy="20" r="8" fill="#87CEEB"/>
+                    </svg>
+                    <span>SolarPro</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/residential">Residential</a></li>
+                    <li><a href="/commercial">Commercial</a></li>
+                    <li><a href="/how-it-works">How it Works</a></li>
+                    <li><a href="/about">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle">Resources <span>▼</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/resources">Solar Guides</a></li>
+                            <li><a href="/resources#faq">FAQs</a></li>
+                            <li><a href="/resources#calculator">Savings Calculator</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/contact" class="cta-button">Get Free Quote</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Form Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h1>Get Your Free Solar Quote</h1>
+                    <p>Fill out the form below and one of our solar experts will contact you within 24 hours with a customized quote.</p>
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="info-icon">📞</div>
+                            <h3>Quick Response</h3>
+                            <p>We'll contact you within 24 hours</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">💰</div>
+                            <h3>No Obligation</h3>
+                            <p>Free consultation with no commitment</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">✅</div>
+                            <h3>Expert Advice</h3>
+                            <p>Get guidance from certified professionals</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="leadForm" class="multi-step-form">
+                        <!-- Step 1: Name -->
+                        <div class="form-step active" data-step="1">
+                            <h2>What's your name?</h2>
+                            <div class="form-group">
+                                <input type="text" id="full_name" name="full_name" placeholder="Full Name" autocomplete="name" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <button type="button" class="btn btn-primary next-step">Continue</button>
+                        </div>
+
+                        <!-- Step 2: Email -->
+                        <div class="form-step" data-step="2">
+                            <h2>What's your email address?</h2>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Email Address" autocomplete="email" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-buttons">
+                                <button type="button" class="btn btn-secondary prev-step">Back</button>
+                                <button type="button" class="btn btn-primary next-step">Continue</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Zip Code -->
+                        <div class="form-step" data-step="3">
+                            <h2>What's your zip code?</h2>
+                            <div class="form-group">
+                                <input type="text" id="zip_code" name="zip_code" placeholder="ZIP Code" autocomplete="postal-code" required pattern="[0-9]{5}" maxlength="5">
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-buttons">
+                                <button type="button" class="btn btn-secondary prev-step">Back</button>
+                                <button type="button" class="btn btn-primary next-step">Continue</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 4: Monthly Bill -->
+                        <div class="form-step" data-step="4">
+                            <h2>What's your average monthly electric bill?</h2>
+                            <div class="form-group">
+                                <div class="input-wrapper">
+                                    <span class="currency">$</span>
+                                    <input type="number" id="monthly_bill" name="monthly_bill" placeholder="0.00" min="0" step="0.01" required>
+                                </div>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-buttons">
+                                <button type="button" class="btn btn-secondary prev-step">Back</button>
+                                <button type="submit" class="btn btn-primary">Submit</button>
+                            </div>
+                        </div>
+
+                        <!-- Success Message -->
+                        <div class="form-success" id="formSuccess">
+                            <div class="success-icon">✓</div>
+                            <h2>Thank You!</h2>
+                            <p>We've received your information and will contact you within 24 hours.</p>
+                            <a href="/" class="btn btn-primary">Return to Home</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="18" fill="#007BFF"/>
+                            <path d="M20 8 L20 32 M8 20 L32 20" stroke="white" stroke-width="2"/>
+                            <circle cx="20" cy="20" r="8" fill="#87CEEB"/>
+                        </svg>
+                        <span>SolarPro</span>
+                    </div>
+                    <p>Powering the future with clean, renewable solar energy.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/residential">Residential</a></li>
+                        <li><a href="/commercial">Commercial</a></li>
+                        <li><a href="/how-it-works">How it Works</a></li>
+                        <li><a href="/about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="/resources">Solar Guides</a></li>
+                        <li><a href="/resources#faq">FAQs</a></li>
+                        <li><a href="/contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@solarpro.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                    <p>Hours: Mon-Fri 8AM-6PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SolarPro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Set the API base URL -->
+    <script>
+        // This will be overridden by Vercel's environment variable in production
+        window.API_BASE_URL = 'http://localhost:3001';
+    </script>
+    
+    <!-- Load the API client first -->
+    <script src="/js/api.js"></script>
+    <!-- Then load other scripts -->
+    <script src="script.js"></script>
+    <script src="form.js"></script>
+</body>
+</html>
+

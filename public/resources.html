@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solar Energy Resources - Guides, FAQs, and Educational Content">
+    <title>Resources - SolarPro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" fill="#007BFF"/>
+                        <path d="M20 8 L20 32 M8 20 L32 20" stroke="white" stroke-width="2"/>
+                        <circle cx="20" cy="20" r="8" fill="#87CEEB"/>
+                    </svg>
+                    <span>SolarPro</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/residential">Residential</a></li>
+                    <li><a href="/commercial">Commercial</a></li>
+                    <li><a href="/how-it-works">How it Works</a></li>
+                    <li><a href="/about">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle">Resources <span>▼</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/resources">Solar Guides</a></li>
+                            <li><a href="/resources#faq">FAQs</a></li>
+                            <li><a href="/resources#calculator">Savings Calculator</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/contact" class="cta-button">Get Free Quote</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Solar Energy Resources</h1>
+            <p>Everything you need to know about solar energy</p>
+        </div>
+    </section>
+
+    <!-- Solar Guides Section -->
+    <section class="guides-section">
+        <div class="container">
+            <h2 class="section-title">Solar Guides</h2>
+            <div class="guides-grid">
+                <article class="guide-card">
+                    <div class="guide-image">📖</div>
+                    <h3>Solar Panel Types Explained</h3>
+                    <p>Learn about monocrystalline, polycrystalline, and thin-film solar panels to choose the best option for your needs.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </article>
+                <article class="guide-card">
+                    <div class="guide-image">💡</div>
+                    <h3>Understanding Net Metering</h3>
+                    <p>Discover how net metering works and how it can maximize your solar energy savings.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </article>
+                <article class="guide-card">
+                    <div class="guide-image">🏠</div>
+                    <h3>Solar Panel Maintenance Guide</h3>
+                    <p>Learn how to maintain your solar panels for optimal performance and longevity.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </article>
+                <article class="guide-card">
+                    <div class="guide-image">💰</div>
+                    <h3>Solar Financing Options</h3>
+                    <p>Explore different financing options including loans, leases, and power purchase agreements.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </article>
+                <article class="guide-card">
+                    <div class="guide-image">📊</div>
+                    <h3>Calculating Your Solar ROI</h3>
+                    <p>Understand how to calculate your return on investment and payback period for solar panels.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </article>
+                <article class="guide-card">
+                    <div class="guide-image">🌍</div>
+                    <h3>Environmental Impact of Solar</h3>
+                    <p>Learn about the positive environmental impact of switching to solar energy.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Savings Calculator Section -->
+    <section class="calculator-section" id="calculator">
+        <div class="container">
+            <h2 class="section-title">Solar Savings Calculator</h2>
+            <div class="calculator-wrapper">
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label for="calc-bill">Monthly Electric Bill ($)</label>
+                        <input type="number" id="calc-bill" placeholder="200" min="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="calc-location">Location</label>
+                        <select id="calc-location">
+                            <option value="sunny">Sunny (CA, AZ, NV)</option>
+                            <option value="moderate">Moderate (TX, FL, GA)</option>
+                            <option value="cloudy">Cloudy (WA, OR, NY)</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary" onclick="calculateSavings()">Calculate Savings</button>
+                </div>
+                <div class="calculator-results" id="calculatorResults">
+                    <h3>Your Potential Savings</h3>
+                    <div class="result-item">
+                        <span class="result-label">System Size Needed</span>
+                        <span class="result-value" id="systemSize">-</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="result-label">Monthly Savings</span>
+                        <span class="result-value" id="monthlySavings">-</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="result-label">Annual Savings</span>
+                        <span class="result-value" id="annualSavings">-</span>
+                    </div>
+                    <div class="result-item highlight">
+                        <span class="result-label">25-Year Savings</span>
+                        <span class="result-value" id="lifetimeSavings">-</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How much do solar panels cost?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>The cost of solar panels varies based on system size, location, and equipment. On average, residential systems range from $15,000 to $25,000 before tax credits. With the 30% federal tax credit, most homeowners pay between $10,500 and $17,500.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How long do solar panels last?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most solar panels come with a 25-year warranty and can last 30-35 years or more. They typically maintain 80% of their efficiency after 25 years of use.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do solar panels work in cloudy weather?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, solar panels can generate electricity even on cloudy days, though at reduced efficiency. Modern panels are designed to capture both direct and indirect sunlight.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is net metering?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Net metering allows you to send excess solar energy back to the grid in exchange for credits on your electricity bill. This means you only pay for the net energy you use.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How long does installation take?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most residential solar installations are completed in 1-2 days. However, the entire process from consultation to activation typically takes 4-8 weeks, including permits and inspections.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What maintenance do solar panels require?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Solar panels require minimal maintenance. Occasional cleaning (especially in dusty areas) and annual inspections are usually sufficient. Most systems include monitoring to alert you to any issues.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="18" fill="#007BFF"/>
+                            <path d="M20 8 L20 32 M8 20 L32 20" stroke="white" stroke-width="2"/>
+                            <circle cx="20" cy="20" r="8" fill="#87CEEB"/>
+                        </svg>
+                        <span>SolarPro</span>
+                    </div>
+                    <p>Powering the future with clean, renewable solar energy.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/residential">Residential</a></li>
+                        <li><a href="/commercial">Commercial</a></li>
+                        <li><a href="/how-it-works">How it Works</a></li>
+                        <li><a href="/about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="/resources">Solar Guides</a></li>
+                        <li><a href="/resources#faq">FAQs</a></li>
+                        <li><a href="/contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@solarpro.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                    <p>Hours: Mon-Fri 8AM-6PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SolarPro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="calculator.js"></script>
+</body>
+</html>
+
